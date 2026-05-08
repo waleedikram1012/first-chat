@@ -1,0 +1,6 @@
+{
+  "name": "Nova Workspace AI",
+  "description": "Premium AI SaaS Chatbot Desktop Application",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
